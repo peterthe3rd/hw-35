@@ -1,7 +1,7 @@
 import pygame
 
 pygame.init()
-window=pygame.display.set_mode(500,500)
+window=pygame.display.set_mode((500,500))
 pygame.display.set_caption("My first game screen")
 background_pic=pygame.transform.scale(pygame.image.load("car.jpeg").convert(),(500,500))
 
